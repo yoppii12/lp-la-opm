@@ -1,0 +1,130 @@
+.section-11 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 80px 0;
+  background-color: var(--color-section-cream);
+}
+
+.section-11__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding-bottom: 50px;
+}
+
+.section-11__heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 1000px;
+  padding: 5px 0 20px;
+  text-align: center;
+}
+
+.section-11__eyebrow {
+  display: block;
+  font-family: var(--font-base);
+  font-weight: var(--fw-bold);
+  font-size: 25px;
+  line-height: 63.7px;
+  color: var(--color-brand-blue);
+}
+
+.section-11__title {
+  display: block;
+  font-family: var(--font-base);
+  font-weight: var(--fw-bold);
+  font-size: 49px;
+  line-height: 63.7px;
+  color: var(--color-text-primary);
+}
+
+.section-11__title-strong {
+  font-family: var(--font-base);
+  font-weight: var(--fw-bold);
+}
+
+.section-11__list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 1000px;
+}
+
+.section-11__card {
+  position: relative;
+  width: 1000px;
+  min-height: 337px;
+  margin-top: 50px;
+  background-color: var(--color-white);
+  border-radius: 20px;
+  box-shadow: 0 0 4px var(--color-shadow-card);
+  display: flex;
+  align-items: flex-start;
+}
+
+.section-11__list .section-11__card:first-child {
+  margin-top: 0;
+}
+
+.section-11__card-image {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 230px;
+  height: 230px;
+  border-radius: 20px 0 0 20px;
+  overflow: hidden;
+}
+
+.section-11__card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.section-11__card-body {
+  margin-left: 300px;
+  width: 700px;
+  padding: 30px 15px 30px 15px;
+  box-sizing: border-box;
+  word-break: break-word;
+}
+
+.section-11__card-quote {
+  font-family: var(--font-base);
+  font-weight: var(--fw-bold);
+  font-size: 25px;
+  line-height: 40px;
+  color: var(--color-card-title);
+  text-align: center;
+  margin: 0 0 20px;
+}
+
+.section-11__card-attribution {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.section-11__card-company,
+.section-11__card-person {
+  font-family: var(--font-base);
+  font-weight: var(--fw-bold);
+  font-size: 14px;
+  line-height: 25.2px;
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.section-11__card-text {
+  font-family: var(--font-base);
+  font-weight: var(--fw-light);
+  font-size: 16px;
+  line-height: 28.8px;
+  color: var(--color-text-primary);
+  margin: 0;
+}

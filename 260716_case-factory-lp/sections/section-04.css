@@ -1,0 +1,118 @@
+.section-04 {
+  background-color: var(--color-panel-bg-solid);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 80px 0;
+  box-sizing: border-box;
+}
+
+.section-04__inner {
+  width: 1000px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.section-04__heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  margin: 0;
+  text-align: center;
+  font-family: var(--font-base);
+  font-weight: var(--fw-bold);
+}
+
+.section-04__heading-eyebrow {
+  color: var(--color-brand-blue);
+  font-size: 25px;
+  line-height: 63.7px;
+}
+
+.section-04__heading-main {
+  color: var(--color-brand-blue);
+  font-size: 49px;
+  line-height: 63.7px;
+}
+
+.section-04__list {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+  margin: 20px 0 0;
+  padding: 0 10px;
+  list-style: none;
+  box-sizing: border-box;
+}
+
+.section-04__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 300px;
+}
+
+.section-04__image-wrap {
+  width: 300px;
+  height: 300px;
+  border-radius: 150px;
+  overflow: hidden;
+}
+
+.section-04__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.section-04__item-title {
+  margin: 30px 0 0;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  font-family: var(--font-base);
+  font-weight: var(--fw-bold);
+  color: var(--color-card-title);
+  font-size: 23px;
+  line-height: 32.2px;
+}
+
+.section-04__item-text {
+  margin: 20px 0 0;
+  width: 300px;
+  font-family: var(--font-base);
+  font-weight: var(--fw-light);
+  color: var(--color-text-primary);
+  font-size: 17px;
+  line-height: 23.8px;
+}
+
+.section-04__divider {
+  width: 300px;
+  height: 35px;
+  margin-top: 30px;
+  background: linear-gradient(to right, var(--color-cta-orange-start), var(--color-cta-orange-end));
+}
+
+.section-04__closing {
+  margin: 30px 0 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  font-family: var(--font-base);
+  font-weight: var(--fw-bold);
+  color: var(--color-text-primary);
+  font-size: 34px;
+  line-height: 54.4px;
+}

@@ -1,0 +1,132 @@
+.section-08 {
+  background: var(--color-panel-bg-solid);
+  padding: 80px 20px 110px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.section-08__inner {
+  width: 100%;
+  max-width: 1000px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.section-08__heading {
+  width: 100%;
+  padding: 5px 0 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.section-08__eyebrow {
+  margin: 0;
+  font-family: var(--font-base);
+  font-weight: var(--fw-bold);
+  font-size: 25px;
+  line-height: 63.7px;
+  color: var(--color-brand-blue);
+}
+
+.section-08__title {
+  margin: 0;
+  font-family: var(--font-base);
+  font-weight: var(--fw-bold);
+  font-size: 49px;
+  line-height: 63.7px;
+  color: var(--color-text-primary);
+}
+
+.section-08__list {
+  list-style: none;
+  margin: 0;
+  padding: 50px 0 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.section-08__item {
+  position: relative;
+  width: 100%;
+  background: var(--color-white);
+  padding: 20px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.section-08__badge {
+  flex-shrink: 0;
+  align-self: stretch;
+  width: 160px;
+  margin: -20px 0 -20px -20px;
+  background: var(--color-teal-accent);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 50px;
+  box-sizing: border-box;
+}
+
+.section-08__badge-label {
+  margin: 0;
+  font-family: var(--font-base);
+  font-weight: var(--fw-bold);
+  font-size: 26px;
+  line-height: 59.8px;
+  color: var(--color-white);
+  text-align: center;
+}
+
+.section-08__badge-number {
+  margin: 0;
+  font-family: var(--font-base);
+  font-weight: var(--fw-bold);
+  font-size: 90px;
+  line-height: 59.8px;
+  color: var(--color-white);
+  text-align: center;
+}
+
+.section-08__text {
+  flex: 1 1 450px;
+  max-width: 450px;
+  display: flex;
+  flex-direction: column;
+}
+
+.section-08__item-title {
+  margin: 0;
+  font-family: var(--font-base);
+  font-weight: var(--fw-bold);
+  font-size: 22px;
+  line-height: 33px;
+  color: var(--color-card-title);
+}
+
+.section-08__item-desc {
+  margin: 15px 0 0;
+  font-family: var(--font-base);
+  font-weight: var(--fw-light);
+  font-size: 15px;
+  line-height: 24px;
+  color: var(--color-text-primary);
+  width: 100%;
+}
+
+.section-08__item-image {
+  flex-shrink: 0;
+  width: 315px;
+  height: 228px;
+  object-fit: cover;
+  display: block;
+}
