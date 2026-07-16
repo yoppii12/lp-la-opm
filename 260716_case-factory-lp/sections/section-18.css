@@ -1,0 +1,109 @@
+.section-18 {
+  background-color: var(--color-white);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 80px 0;
+  font-family: var(--font-base);
+}
+
+.section-18__inner {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.section-18__container {
+  width: var(--container-width);
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.section-18__heading {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 5px 0 10px;
+}
+
+.section-18__eyebrow,
+.section-18__title {
+  margin: 0;
+  font-weight: var(--fw-bold);
+  font-size: 20px;
+  line-height: 26px;
+  color: var(--color-text-primary);
+  text-align: center;
+}
+
+.section-18__table-wrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+}
+
+.section-18__table {
+  width: 500px;
+  max-width: 100%;
+  border-collapse: collapse;
+}
+
+.section-18__header-cell,
+.section-18__cell {
+  border-bottom: 1px solid var(--color-border-gray);
+  padding: 10px 10px 10px 0;
+  font-size: 16px;
+  line-height: 25.6px;
+  color: var(--color-text-primary);
+  text-align: left;
+  vertical-align: top;
+}
+
+.section-18__header-cell {
+  width: 150px;
+  font-weight: var(--fw-bold);
+  white-space: nowrap;
+}
+
+.section-18__cell {
+  font-weight: var(--fw-light);
+  padding-right: 0;
+}
+
+.section-18__row--last .section-18__header-cell,
+.section-18__row--last .section-18__cell {
+  border-bottom: none;
+}
+
+.section-18__link {
+  color: var(--color-text-primary);
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .section-18__header-cell,
+  .section-18__cell {
+    display: block;
+    width: 100%;
+    border-bottom: none;
+    padding: 4px 0;
+  }
+
+  .section-18__row {
+    display: block;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--color-border-gray);
+  }
+
+  .section-18__row--last {
+    border-bottom: none;
+  }
+}

@@ -1,9 +1,9 @@
 {
   "meta": {
-    "source": "Figma: harasaki-yoshika-s-team-library, node 420:4058 (Body:margin)",
+    "source": "Figma: harasaki-yoshika-s-team-library, node 420:4058 (Body:margin); sections 17-18 supplemented from aka-sute-s-team-library, node 4311:3 (same design, different file copy)",
     "sourceUrl": "https://www.figma.com/design/xE4uHn5Emd2BJdxgOMT6iZ/harasaki-yoshika-s-team-library?node-id=420-4058",
     "extractedOn": "2026-07-16",
-    "notes": "Extracted directly from Figma layer styles (no Figma Variables were defined on this file — get_variable_defs returned empty). Values below are literal design values, not overridden by any external brand guideline. Two sections (17: 420:4646, 18: 420:4711) could not be extracted because the connected Figma account hit its Starter-plan MCP tool-call limit; re-run once the quota resets or the plan is upgraded."
+    "notes": "Extracted directly from Figma layer styles (no Figma Variables were defined on this file — get_variable_defs returned empty). Values below are literal design values, not overridden by any external brand guideline. Sections 17 (Contact/inquiry form) and 18 (Company info table) were extracted in a follow-up pass from a duplicate copy of the same team library file (aka-sute-s-team-library, nodes 4311:591 / 4311:656) after the original file's MCP quota was exhausted; new tokens added below (color.form.*) are additive and do not change any previously extracted value."
   },
   "color": {
     "base": {
@@ -49,7 +49,13 @@
       "cta": "rgba(0,0,0,0.3)",
       "card": "#EEEEEE"
     },
-    "ctaText": "rgba(255,255,255,0.99)"
+    "ctaText": "rgba(255,255,255,0.99)",
+    "form": {
+      "fieldBg": "#F2F2F2",
+      "fieldBorder": "#C9C9C9",
+      "inputBorder": "#BFBFBF",
+      "placeholder": "#DDDDDD"
+    }
   },
   "typography": {
     "fontFamily": "'Noto Sans JP', sans-serif",
@@ -80,9 +86,5 @@
     "containerWidth": "1000px",
     "heroContainerWidth": "1150px",
     "footerContainerWidth": "1374px"
-  },
-  "incomplete_sections": [
-    { "id": "section-17", "figmaNodeId": "420:4646", "reason": "Figma MCP tool-call limit (Starter plan) reached before extraction" },
-    { "id": "section-18", "figmaNodeId": "420:4711", "reason": "Figma MCP tool-call limit (Starter plan) reached before extraction" }
-  ]
+  }
 }
