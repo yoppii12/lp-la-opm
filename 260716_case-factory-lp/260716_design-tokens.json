@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "source": "Figma: harasaki-yoshika-s-team-library, node 420:4058 (Body:margin)",
+    "sourceUrl": "https://www.figma.com/design/xE4uHn5Emd2BJdxgOMT6iZ/harasaki-yoshika-s-team-library?node-id=420-4058",
+    "extractedOn": "2026-07-16",
+    "notes": "Extracted directly from Figma layer styles (no Figma Variables were defined on this file — get_variable_defs returned empty). Values below are literal design values, not overridden by any external brand guideline. Two sections (17: 420:4646, 18: 420:4711) could not be extracted because the connected Figma account hit its Starter-plan MCP tool-call limit; re-run once the quota resets or the plan is upgraded."
+  },
+  "color": {
+    "base": {
+      "bg": "#FFFFFF",
+      "white": "#FFFFFF",
+      "textPrimary": "#1A1A1A",
+      "textSecondary": "#333333"
+    },
+    "brand": {
+      "blue": "#0071B9",
+      "accentBlue": "#2D84CD",
+      "gradientBlueEnd": "#33AADE",
+      "navy": "#00076B",
+      "tealAccent": "#1A7A9D"
+    },
+    "accent": {
+      "yellow": "#FFEA00",
+      "ctaOrangeStart": "#EE5A24",
+      "ctaOrangeEnd": "#F8AD3B",
+      "redAccent": "#EB1C24"
+    },
+    "surface": {
+      "panelBg": "rgba(235,247,252,0.95)",
+      "panelBgSolid": "#EBF7FC",
+      "sectionCream": "#FFFDF1",
+      "section03Bg": "#F6F6F6",
+      "cardBgLight": "#F4F7F7",
+      "cardBgBlue": "#E3F8FE",
+      "highlightPink": "rgba(236,198,197,0.42)"
+    },
+    "text": {
+      "cardTitle": "#222222",
+      "captionText": "#222222"
+    },
+    "border": {
+      "grayHeader": "#6E6E6E",
+      "borderGray": "#B0B0B0",
+      "controlGray": "#CCCCCC",
+      "lineGray": "#E3E3E3",
+      "dividerGray": "#808080"
+    },
+    "shadow": {
+      "cta": "rgba(0,0,0,0.3)",
+      "card": "#EEEEEE"
+    },
+    "ctaText": "rgba(255,255,255,0.99)"
+  },
+  "typography": {
+    "fontFamily": "'Noto Sans JP', sans-serif",
+    "fontWeight": {
+      "light": 300,
+      "medium": 500,
+      "bold": 600,
+      "black": 900
+    },
+    "scale": {
+      "note": "font sizes observed across the page, in px, from smallest to largest",
+      "sizes": [14, 15, 16, 17, 18, 20, 21, 22, 23, 24, 25, 26, 28, 29, 30, 32, 34, 35, 36, 49, 64, 66, 90]
+    }
+  },
+  "spacing": {
+    "note": "common px values observed for padding/margin/gap",
+    "scale": [4, 5, 8, 10, 15, 16, 20, 30, 32, 34, 40, 50, 80, 122]
+  },
+  "radius": {
+    "sm": "8px",
+    "md": "10px",
+    "lg": "20px",
+    "pill": "65px",
+    "circle-badge": "56px",
+    "circle-avatar": "150px"
+  },
+  "layout": {
+    "containerWidth": "1000px",
+    "heroContainerWidth": "1150px",
+    "footerContainerWidth": "1374px"
+  },
+  "incomplete_sections": [
+    { "id": "section-17", "figmaNodeId": "420:4646", "reason": "Figma MCP tool-call limit (Starter plan) reached before extraction" },
+    { "id": "section-18", "figmaNodeId": "420:4711", "reason": "Figma MCP tool-call limit (Starter plan) reached before extraction" }
+  ]
+}

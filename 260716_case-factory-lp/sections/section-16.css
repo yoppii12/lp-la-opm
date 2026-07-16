@@ -1,0 +1,128 @@
+.section-16 {
+  background-color: var(--color-panel-bg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 80px 0;
+  font-family: var(--font-base);
+}
+
+.section-16__inner {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 20px;
+}
+
+.section-16__container {
+  width: 1000px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.section-16__heading {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 5px 0 20px;
+}
+
+.section-16__eyebrow {
+  margin: 0;
+  font-weight: var(--fw-bold);
+  font-size: 25px;
+  line-height: 63.7px;
+  color: var(--color-brand-blue);
+  text-align: center;
+}
+
+.section-16__title {
+  margin: 0;
+  font-weight: var(--fw-bold);
+  font-size: 49px;
+  line-height: 63.7px;
+  color: var(--color-text-primary);
+  text-align: center;
+}
+
+.section-16__divider {
+  width: 80px;
+  height: 0;
+  border: none;
+  border-bottom: 3px solid var(--color-divider-gray);
+  margin-top: 10px;
+}
+
+.section-16__list {
+  width: 1000px;
+  max-width: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding-top: 50px;
+}
+
+.section-16__qa {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.section-16__qa--first {
+  margin-top: 0;
+}
+
+.section-16__q {
+  display: flex;
+  align-items: center;
+  gap: 38px;
+  min-height: 66px;
+  width: 100%;
+  background-color: var(--color-teal-accent);
+  border-radius: 10px;
+  padding: 0 20px;
+  font-weight: var(--fw-bold);
+  font-size: 23px;
+  line-height: 25.6px;
+  color: var(--color-white);
+  box-sizing: border-box;
+}
+
+.section-16__q-label {
+  flex-shrink: 0;
+}
+
+.section-16__q-text {
+  word-break: break-word;
+}
+
+.section-16__a {
+  display: flex;
+  align-items: flex-start;
+  gap: 38px;
+  width: 100%;
+  padding: 18px 20px 20px;
+  font-size: 18px;
+  line-height: 32.4px;
+  box-sizing: border-box;
+  margin: 0;
+}
+
+.section-16__a-label {
+  flex-shrink: 0;
+  font-weight: var(--fw-bold);
+  color: var(--color-teal-accent);
+}
+
+.section-16__a-text {
+  font-weight: var(--fw-light);
+  color: var(--color-text-primary);
+  word-break: break-word;
+}
